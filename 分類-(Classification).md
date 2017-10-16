@@ -12,9 +12,15 @@ Oracle Data Miningは、この分類のためのアルゴリズムとして以�
 * [一般化線型モデル(GLM)](http://docs.oracle.com/cd/E82638_01/DMCON/generalized-linear-models.htm)
 * [サポート・ベクター・マシン(SVM)](http://docs.oracle.com/cd/E82638_01/DMCON/support-vector-machines.htm)
 ----
-## 分類モデルの例
-** あああ 
+## 分類モデルの活用例
+* ロイヤルカスタマーの予測
+* 稼働会員から外れる会員の予測
+* 優良商品へ成長する製品の予測
+* インバウンドニーズのある店舗の予測
+など
 
 ## 分類モデルのサンプル
+* シナリオ
+* 環境およびデータの準備
 * [ハンズオン資料](http://)
 
