@@ -5,7 +5,7 @@
 上図の例では、「契約」列にYes/Noが入力されており、これをターゲットとして「分類モデル」を構築します。結果として、Yes/Noになるであろう条件群とその確率が出力されます。
 
 
-Oracle Data Mining は、分類のためのアルゴリズムとして以下の4つのアルゴリズムを提供しています。ドキュメントのリンクも入れてみる
+Oracle Data Mining は、分類のためのアルゴリズムとして以下の4つのアルゴリズムを提供しています。
 
 * [ディシジョン・ツリー](http://docs.oracle.com/cd/E82638_01/DMCON/decision-tree.htm)
 * [Naive Bayes(NB)](http://docs.oracle.com/cd/E82638_01/DMCON/naive-bayes.htm)
