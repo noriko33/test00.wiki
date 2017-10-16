@@ -3,12 +3,12 @@
 図を入れる
 
 上図の例では、「契約」列にYes/Noが入力されており、これをターゲットとして「分類モデル」を構築します。結果として、Yes/Noになるであろう条件群とその確率が出力されます。
-属性(データベース表の列)が多いほど、人の眼で判断することは難しくなりますが、分類モデルにとってはより詳細な条件分岐が提供できる可能性ができることになります。
+
 
 Oracle Data Mining は、分類のためのアルゴリズムとして以下の4つのアルゴリズムを提供しています。ドキュメントのリンクも入れてみる
 
-* Decision Tree(DT): ディシジョン・ツリー
-* Naive Bayes(NB)
-* 一般化線型モデル(GLM)
-* サポート・ベクター・マシン(SVM)
+* [ディシジョン・ツリー](http://docs.oracle.com/cd/E82638_01/DMCON/decision-tree.htm)
+* [Naive Bayes(NB)](http://docs.oracle.com/cd/E82638_01/DMCON/naive-bayes.htm)
+* [一般化線型モデル(GLM)](http://docs.oracle.com/cd/E82638_01/DMCON/generalized-linear-models.htm)
+* [サポート・ベクター・マシン(SVM)](http://docs.oracle.com/cd/E82638_01/DMCON/support-vector-machines.htm)
 ----
